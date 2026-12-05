@@ -185,22 +185,4 @@ redistribution is explicitly permitted.
     models, and evaluate them.
 5.  Review the generated metrics, statistical tests, and visualizations.
 
-The notebook currently contains environment-specific paths. Update these
-paths before running it on another machine.
 
-## Data Privacy and Usage
-
-This project concerns medical imaging data. Ensure that dataset access,
-processing, and redistribution comply with the source dataset's license,
-institutional requirements, and applicable privacy rules. Do not publish
-patient-identifiable information, raw scans, or segmentation labels in a
-public repository.
-
-## Notes
-
--   Reported metrics are specific to the run documented in the
-    accompanying notebook export.
--   Training and test results depend on the dataset split,
-    preprocessing, hardware, and model configuration.
--   A complete reproduction requires the source MRI data and labels,
-    dependencies, and any required trained checkpoints.
